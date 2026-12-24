@@ -1,0 +1,19 @@
+WITCHER 3 LIVE HUNT - LICENSE
+Crimson Gaming
+
+Copyright (c) 2026 Crimson Gaming. All Rights Reserved. Free for personal, non-commercial use only. You may download and use this mod and companion app for free, and show it in streams or videos with credit to Crimson Gaming (https://www.youtube.com/@CrimsonX40). You may NOT re-upload, redistribute, modify and re-release, rebrand, claim credit for, or monetize/paywall any part of this work without written permission from Crimson Gaming.
+
+PERMISSIONS SUMMARY
+  Allowed:     Download and use for free for personal, non-commercial play.
+               Show Live Hunt in streams and videos with credit to Crimson Gaming.
+  Not allowed: Re-uploading or redistributing the files anywhere else.
+               Modifying and re-releasing, rebranding, or claiming credit for this work.
+               Reusing its code, UI, data, artwork, logo or icon.
+               Selling, monetizing or paywalling any part of it.
+  Any other use requires written permission from Crimson Gaming.
+
+Third-party open-source components keep their own licenses; see THIRD_PARTY_LICENSES.txt.
+The Witcher 3: Wild Hunt is a trademark of CD PROJEKT RED. This is an unofficial fan work
+and is not approved or endorsed by CD PROJEKT RED.
+
+Official sources: Crimson Gaming on YouTube https://www.youtube.com/@CrimsonX40

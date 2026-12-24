@@ -1,0 +1,25 @@
+THIRD-PARTY LICENSES AND CREDITS
+Witcher 3 Live Hunt by Crimson Gaming
+
+These notices cover bundled third-party open-source components only. They do not change
+the license of Crimson Gaming's own code, UI, data, artwork, logo, icon or audio beds,
+which remain Copyright (c) 2026 Crimson Gaming - All Rights Reserved (see LICENSE.txt).
+
+1. Kokoro-82M text-to-speech model (kokoro-v1.0.onnx, voices-v1.0.bin)
+   License: Apache License 2.0.  https://www.apache.org/licenses/LICENSE-2.0
+
+2. kokoro-onnx runtime and Python dependencies
+   See kokoro_emma\LICENSE.txt for the bundled Python runtime license texts.
+
+3. Python runtime (kokoro_emma\python*.exe / dlls)
+   Python Software Foundation License.
+
+4. FluidR3_GM soundfont, used to render the five original Live Hunt ambient undertone beds
+   Copyright 2000-2002, 2008 Frank Wen. MIT License.
+
+5. FluidSynth (used offline to render the undertone beds; not required by players)
+   GNU LGPL 2.1.
+
+Full undertone record: undertones\LICENSES_AND_SOURCES.txt
+
+No Witcher 3 game assets, music or audio are redistributed.
